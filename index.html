@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fort Capital Investment Advisory | Professional Wealth Management</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <!-- MAIN NAVIGATION HEADER -->
+    <header class="main-header">
+        <div class="container header-inner">
+            <a href="#" class="logo-area">
+                <!-- Premium SVG Logo of fortress shield & growth line -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="logo-icon">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <path d="M12 8v8"/>
+                    <path d="M9 13h6"/>
+                    <path d="M12 11l3-3"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="brand-name">FORT CAPITAL</span>
+                    <span class="brand-tagline">Investment Advisory</span>
+                </div>
+            </a>
+
+            <!-- Generic Registered Advisory Badge -->
+            <div class="sebi-header-badge">
+                <span class="dot-indicator animate-pulse"></span>
+                <span>Registered Investment Advisory</span>
+            </div>
+
+            <!-- Navbar Links -->
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">Methodology</a>
+                <a href="#services" class="nav-link">Portfolios</a>
+                <a href="#performance" class="nav-link">Performance</a>
+                <a href="#risk-profiler" class="nav-link">Risk Profiler</a>
+                <a href="#compliance" class="nav-link">Disclosures</a>
+                <a href="#contact" class="btn btn-primary btn-sm">Enquire Now</a>
+            </nav>
+            
+            <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION SIDE DRAWER -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <span class="drawer-title">Menu</span>
+            <button class="close-drawer-btn" id="close-drawer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="drawer-body">
+            <a href="#about" class="drawer-link">Methodology</a>
+            <a href="#services" class="drawer-link">Portfolios</a>
+            <a href="#performance" class="drawer-link">Performance</a>
+            <a href="#risk-profiler" class="drawer-link">Risk Profiler</a>
+            <a href="#compliance" class="drawer-link">Disclosures</a>
+            <a href="#contact" class="btn btn-primary btn-block">Enquire Now</a>
+            <div class="sebi-drawer-badge">
+                <span>Registered Investment Advisory</span>
+            </div>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+
+    <!-- MANDATORY REGULATORY DISCLAIMER POPUP MODAL -->
+    <div class="modal-overlay active" id="sebi-disclaimer-modal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div class="modal-title-wrapper">
+                    <!-- Warning SVG Icon -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="warning-icon">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                        <line x1="12" y1="9" x2="12" y2="13"/>
+                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                    </svg>
+                    <h3>Regulatory Disclaimer & Disclosure</h3>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="sebi-callout-box">
+                    <p class="sebi-main-disclaimer">
+                        "Investment in securities market are subject to market risks. Read all the related documents carefully before investing."
+                    </p>
+                </div>
+                
+                <div class="modal-content-details">
+                    <p><strong>Fort Capital Investment Advisory</strong> is a registered investment advisory concern. Registration granted by regulatory bodies, membership of BASL and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors.</p>
+                    
+                    <p>By proceeding and browsing this website, you acknowledge and agree to the following terms:</p>
+                    <ul>
+                        <li><strong>No Assured Returns:</strong> Stock market trading and investing involve substantial capital risks. We offer strategic investment portfolios based on thorough technical and fundamental research, but we do not guarantee profits or assure target achievements.</li>
+                        <li><strong>Independent Decisions:</strong> Client is solely responsible for their trading decisions and execution. Fort Capital is not liable for any losses arising directly or indirectly from our portfolio advice.</li>
+                        <li><strong>Fund Handling:</strong> We do not take custody of client funds or securities. All payments for our research fees must be made directly to our registered bank accounts, and trading should be done through your own broker.</li>
+                        <li><strong>Risk Profiling:</strong> Advisory services will be activated only after successful completion of the client risk profile and execution of the Investment Advisory Agreement.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="decline-disclaimer-btn">Decline & Exit</button>
+                <button class="btn btn-primary" id="accept-disclaimer-btn">I Accept & Proceed</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+        <div class="grid-background"></div>
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <span class="hero-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shield-check-icon">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <path d="m9 11 2 2 4-4"/>
+                    </svg>
+                    Research-Driven Investment Advisory
+                </span>
+                <h1 class="hero-title">Scientific Research.<br><span class="gradient-text">Wealth Created Professionally.</span></h1>
+                <p class="hero-description">
+                    Empowering HNI and retail investors with institutional-grade equity research, systematic portfolio strategies, and long-term advisory. Zero hidden costs, transparent performance tracking, and data-backed analysis.
+                </p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-primary btn-lg">Explore Portfolios</a>
+                    <a href="#performance" class="btn btn-outline btn-lg">View Track Record</a>
+                </div>
+            </div>
+            
+            <!-- Sleek interactive hero preview panel showing portfolio performance -->
+            <div class="hero-preview-card">
+                <div class="card-header-accent"></div>
+                <div class="preview-header">
+                    <span class="badge-live">MODEL PORTFOLIO RETURNS</span>
+                    <span class="preview-date" id="live-time">2026</span>
+                </div>
+                <div class="stat-rows">
+                    <div class="stat-row-item">
+                        <span class="label">Tactical Growth Portfolio Return</span>
+                        <div class="value-wrapper">
+                            <span class="value txt-success">+31.2%</span>
+                            <span class="sub-label">FY26 Year-to-Date</span>
+                        </div>
+                    </div>
+                    <div class="stat-row-item">
+                        <span class="label">Compounding Alpha CAGR</span>
+                        <div class="value-wrapper">
+                            <span class="value text-primary">+24.6%</span>
+                            <span class="sub-label">3-Year Average CAGR</span>
+                        </div>
+                    </div>
+                    <div class="stat-row-item">
+                        <span class="label">Companies Under Active Coverage</span>
+                        <div class="value-wrapper">
+                            <span class="value">85</span>
+                            <span class="sub-label">Quarterly Research Updates</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="preview-footer-note">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-mini-icon">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="12" y1="16" x2="12" y2="12"/>
+                        <line x1="12" y1="8" x2="12.01" y2="8"/>
+                    </svg>
+                    <span>Past performance is not indicative of future returns.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY TRUST METRICS -->
+    <section class="metrics-bar-section">
+        <div class="container">
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <h3 class="metric-number" data-target="10">10+</h3>
+                    <p class="metric-label">Years Combined Research Experience</p>
+                </div>
+                <div class="metric-card">
+                    <h3 class="metric-number" data-target="500">₹500Cr+</h3>
+                    <p class="metric-label">Assets Advised (AUM equivalent)</p>
+                </div>
+                <div class="metric-card">
+                    <h3 class="metric-number" data-target="5000">5,000+</h3>
+                    <p class="metric-label">Happy Wealth Creators</p>
+                </div>
+                <div class="metric-card">
+                    <h3 class="metric-number" data-target="100">100%</h3>
+                    <p class="metric-label">Client Suitability & Risk Compliance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METHODOLOGY SECTION -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-title-area text-center">
+                <span class="section-tag">Methodology</span>
+                <h2 class="section-heading">How Fort Capital Delivers Value</h2>
+                <p class="section-subheading">We don't rely on hype or rumors. Our advisory is built on rigorous analytics and strict risk mitigation frameworks.</p>
+            </div>
+            
+            <div class="methodology-grid">
+                <div class="methodology-card">
+                    <div class="step-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="meth-icon">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            <line x1="11" y1="8" x2="11" y2="14"/>
+                            <line x1="8" y1="11" x2="14" y2="11"/>
+                        </svg>
+                    </div>
+                    <h4>1. Quantitative Screening</h4>
+                    <p>We screen listed companies on fundamental criteria like EPS growth momentum, high return on equity (ROE), operating cash flows, and institutional buying patterns (FII/DII accumulation).</p>
+                </div>
+                <div class="methodology-card">
+                    <div class="step-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="meth-icon">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h4>2. Valuation Assessment</h4>
+                    <p>Once fundamentals are qualified, our analysts use absolute and relative valuation metrics to find entry points where downside is protected and growth outlook is strong.</p>
+                </div>
+                <div class="methodology-card">
+                    <div class="step-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="meth-icon">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="9" y1="9" x2="15" y2="15"/>
+                            <line x1="15" y1="9" x2="9" y2="15"/>
+                        </svg>
+                    </div>
+                    <h4>3. Portfolio Diversification</h4>
+                    <p>Every strategy is structured with pre-defined allocation limits per sector and stock to control volatility. We focus heavily on downside protection and capital preservation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SERVICES SECTION -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-title-area text-center">
+                <span class="section-tag">Strategies</span>
+                <h2 class="section-heading">Model Portfolio Advisory Solutions</h2>
+                <p class="section-subheading">Choose an advisory strategy that matches your capital size, holding capacity, and risk tolerance.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-badge">Dynamic Growth</div>
+                    <h3>Tactical Growth Strategy</h3>
+                    <p class="service-desc">Designed for active investors seeking capital appreciation through high-momentum sectors and quality midcaps.</p>
+                    
+                    <div class="plan-details">
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Holding Period:</span>
+                            <span class="detail-val">3 - 12 Months</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Risk Profile:</span>
+                            <span class="detail-val txt-warning">Moderate Risk</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Updates:</span>
+                            <span class="detail-val">Monthly Review</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Ideal Capital:</span>
+                            <span class="detail-val">₹2 Lakhs - ₹10 Lakhs</span>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-area">
+                        <span class="price-val">₹4,999</span>
+                        <span class="price-duration">/ Month</span>
+                        <div class="gst-notice">+18% GST Applicable</div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-outline btn-block btn-select-plan" data-plan="Tactical Growth Strategy">Enquire About Plan</a>
+                </div>
+
+                <!-- Service Card 2 (Recommended/Premium) -->
+                <div class="service-card featured">
+                    <div class="featured-ribbon">Most Popular</div>
+                    <div class="service-badge featured-badge">Wealth Building</div>
+                    <h3>Compounding Alpha Portfolio</h3>
+                    <p class="service-desc">For investors looking to build a high-quality portfolio of compounding companies and structural market leaders.</p>
+                    
+                    <div class="plan-details">
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Holding Period:</span>
+                            <span class="detail-val text-primary">1 - 3 Years</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Risk Profile:</span>
+                            <span class="detail-val txt-success">Low to Moderate</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Portfolio Size:</span>
+                            <span class="detail-val">12 - 15 Curated Stocks</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Ideal Capital:</span>
+                            <span class="detail-val">₹5 Lakhs and above</span>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-area">
+                        <span class="price-val text-primary">₹14,999</span>
+                        <span class="price-duration">/ 6 Months</span>
+                        <div class="gst-notice">+18% GST Applicable</div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary btn-block btn-select-plan" data-plan="Compounding Alpha Portfolio">Enquire About Plan</a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-badge">Asset Allocation</div>
+                    <h3>Dynamic Asset Allocation</h3>
+                    <p class="service-desc">Multi-asset strategy shifting allocations dynamically between largecap equities, debt funds, and gold instruments.</p>
+                    
+                    <div class="plan-details">
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Holding Period:</span>
+                            <span class="detail-val">1 Year & Above</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Risk Profile:</span>
+                            <span class="detail-val txt-success">Low Risk</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Updates:</span>
+                            <span class="detail-val">Quarterly Rebalancing</span>
+                        </div>
+                        <div class="plan-detail-item">
+                            <span class="detail-label">Ideal Capital:</span>
+                            <span class="detail-val">₹5 Lakhs and above</span>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-area">
+                        <span class="price-val">₹9,999</span>
+                        <span class="price-duration">/ 6 Months</span>
+                        <div class="gst-notice">+18% GST Applicable</div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-outline btn-block btn-select-plan" data-plan="Dynamic Asset Allocation">Enquire About Plan</a>
+                </div>
+            </div>
+            
+            <p class="services-compliance-disclaimer text-center">
+                *Note: Advisory services will only be rendered after execution of agreement & completion of mandatory suitability risk assessment. Fees are non-refundable. We do not offer profit sharing, guaranteed returns, or fund management services.
+            </p>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO PERFORMANCE TRACK RECORD -->
+    <section class="performance-section" id="performance">
+        <div class="container">
+            <div class="section-title-area text-center">
+                <span class="section-tag">Performance</span>
+                <h2 class="section-heading">Historical Model Portfolio Returns</h2>
+                <p class="section-subheading">We maintain transparent records of our model portfolio performance. Compare historical returns against the benchmark indices below.</p>
+            </div>
+
+            <!-- Dashboard Control Box -->
+            <div class="dashboard-controls">
+                <div class="filter-group">
+                    <span class="filter-label">Model Portfolio:</span>
+                    <button class="filter-btn active" data-category="ALL">All Portfolios</button>
+                    <button class="filter-btn" data-category="Growth">Tactical Growth</button>
+                    <button class="filter-btn" data-category="Alpha">Compounding Alpha</button>
+                    <button class="filter-btn" data-category="Tactical">Dynamic Asset Allocation</button>
+                </div>
+            </div>
+
+            <!-- Table Wrapper -->
+            <div class="table-responsive">
+                <table class="performance-table" id="performance-table">
+                    <thead>
+                        <tr>
+                            <th>Model Portfolio Strategy</th>
+                            <th>Inception Year</th>
+                            <th>Risk Profile</th>
+                            <th>1-Year Return</th>
+                            <th>3-Year Return (CAGR)</th>
+                            <th>Return Since Inception</th>
+                            <th>Associated Benchmark</th>
+                            <th>Benchmark Return (Since Inc.)</th>
+                            <th>Outperformance Alpha</th>
+                        </tr>
+                    </thead>
+                    <tbody id="performance-table-body">
+                        <!-- Populated dynamically via JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="performance-compliance-text">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-icon">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="12" y1="16" x2="12" y2="12"/>
+                    <line x1="12" y1="8" x2="12.01" y2="8"/>
+                </svg>
+                <span>Disclaimer: The returns displayed represent mathematical calculations based on the model allocation levels. Actual client returns may vary due to custom executions, broker costs, slippages, and deposit timings. Past performance is not a guarantee of future returns.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- RISK PROFILER SURVEY WIZARD -->
+    <section class="risk-profiler-section" id="risk-profiler">
+        <div class="container">
+            <div class="risk-profiler-wrapper">
+                <div class="risk-profiler-intro" id="risk-intro">
+                    <span class="profiler-tag">MANDATORY SURVEY</span>
+                    <h2>Interactive Suitability & Risk Profiler</h2>
+                    <p>Regulatory frameworks recommend assessing your risk tolerance before offering investment advisory. Take this 4-question profile assessment to determine your investor persona instantly.</p>
+                    <button class="btn btn-primary" id="start-profiler-btn">Start Risk Profiling</button>
+                </div>
+
+                <div class="risk-profiler-quiz hidden" id="risk-quiz">
+                    <!-- Progress Bar -->
+                    <div class="progress-container">
+                        <div class="progress-bar" id="quiz-progress" style="width: 25%;"></div>
+                    </div>
+                    <span class="step-counter" id="quiz-step-counter">Question 1 of 4</span>
+
+                    <!-- Question Container -->
+                    <div class="quiz-question-box" id="quiz-question-container">
+                        <!-- Injected via JavaScript -->
+                    </div>
+                </div>
+
+                <div class="risk-profiler-result hidden" id="risk-result">
+                    <div class="result-icon-success">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Your Risk Profile: <span id="user-profile-type" class="gradient-text">Balanced Investor</span></h3>
+                    <p id="user-profile-desc">You are willing to accept moderate volatility to generate inflation-beating long term growth. You prefer a balance of structural growth companies and steady asset allocation.</p>
+                    
+                    <div class="recommended-service-box">
+                        <h5>Recommended Advisory Strategy:</h5>
+                        <h4 id="recommended-plan-name">Compounding Alpha Portfolio</h4>
+                        <p id="recommended-plan-desc">A diversified strategy offering 12-15 long-term compounding stocks with strict downside allocation limits.</p>
+                        <button class="btn btn-primary btn-sm" id="apply-profile-cta">Select & Autofill Enquiry</button>
+                    </div>
+                    
+                    <button class="btn btn-link btn-xs" id="restart-quiz-btn">Retake Profiler</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGULATORY DISCLOSURES -->
+    <section class="compliance-directory-section" id="compliance">
+        <div class="container">
+            <div class="section-title-area text-center">
+                <span class="section-tag">Compliance</span>
+                <h2 class="section-heading">Regulatory Disclosures & Escalation</h2>
+                <p class="section-subheading">Important regulatory statements and dispute resolution contact info for transparency.</p>
+            </div>
+            
+            <div class="compliance-grid">
+                <!-- Left compliance card: Info -->
+                <div class="compliance-info-card">
+                    <h4>Entity Disclosures</h4>
+                    <p class="matrix-intro">Fort Capital Investment Advisory is committed to clean advisory structures.</p>
+                    <table class="compliance-meta-table">
+                        <tr>
+                            <th>Adviser Name</th>
+                            <td>Fort Capital Investment Advisory</td>
+                        </tr>
+                        <tr>
+                            <th>Status</th>
+                            <td>Registered Investment Advisory Firm</td>
+                        </tr>
+                        <tr>
+                            <th>Research Scope</th>
+                            <td>Indian Listed Securities (NSE & BSE)</td>
+                        </tr>
+                        <tr>
+                            <th>Fee Structure</th>
+                            <td>Fixed subscription fee model only (Non-performance linked)</td>
+                        </tr>
+
+                    </table>
+                </div>
+
+                <!-- Right compliance card: Grievance escalation matrix -->
+                <div class="compliance-info-card">
+                    <h4>Dispute & Grievance Desk</h4>
+                    <p class="matrix-intro">For enquiries, assistance, or resolving queries, reach out to our support channel.</p>
+                    
+                    <table class="compliance-meta-table">
+                        <tr>
+                            <th>Compliance Support Helpdesk</th>
+                            <td>Support Team</td>
+                        </tr>
+                        <tr>
+                            <th>Official Escalation Email</th>
+                            <td><a href="mailto:support@fortcapitalinvestmentadvisory.org" class="email-link">support@fortcapitalinvestmentadvisory.org</a></td>
+                        </tr>
+                        <tr>
+                            <th>Hours of Operation</th>
+                            <td>Monday to Friday, 9:30 AM - 5:30 PM (IST)</td>
+                        </tr>
+                        <tr>
+                            <th>Dispute Redressal Process</th>
+                            <td>Initial review is logged within 24 hours. Full resolution provided within 10 working days.</td>
+                        </tr>
+                    </table>
+
+                    <div class="scores-box">
+                        <h5>Filing complaints on regulatory portals:</h5>
+                        <p>In case of unresolved grievances, clients can lodge formal disputes on regulatory complaint platforms such as SEBI SCORES or use online arbitration mechanisms where applicable.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT US / LEAD FORM -->
+    <section class="contact-section" id="contact">
+        <div class="container contact-inner">
+            <div class="contact-text-col">
+                <span class="section-tag text-left">Connect with Us</span>
+                <h2>Start Your Wealth Journey Today</h2>
+                <p>Have questions about subscriptions, billing, or suitability? Fill out the inquiry sheet, and our advisory desk will contact you within 24 business hours.</p>
+                
+                <div class="contact-direct-info">
+                    <div class="direct-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="direct-icon">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <div>
+                            <h5>Official Support & Enquiries</h5>
+                            <p><a href="mailto:support@fortcapitalinvestmentadvisory.org">support@fortcapitalinvestmentadvisory.org</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Card -->
+            <div class="contact-form-card">
+                <form id="lead-form" novalidate>
+                    <div class="form-group">
+                        <label for="form-name">Full Name *</label>
+                        <input type="text" id="form-name" placeholder="Enter your full name" required>
+                        <div class="error-feedback" id="error-name">Please enter your name</div>
+                    </div>
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="form-email">Email Address *</label>
+                            <input type="email" id="form-email" placeholder="name@domain.com" required>
+                            <div class="error-feedback" id="error-email">Please enter a valid email</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-phone">Mobile Number *</label>
+                            <input type="tel" id="form-phone" placeholder="10-digit number" required>
+                            <div class="error-feedback" id="error-phone">Enter a valid 10-digit mobile</div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-plan">Advisory Strategy *</label>
+                        <select id="form-plan" required>
+                            <option value="" disabled selected>Select Portfolio Strategy</option>
+                            <option value="Tactical Growth Strategy">Tactical Growth Strategy</option>
+                            <option value="Compounding Alpha Portfolio">Compounding Alpha Portfolio</option>
+                            <option value="Dynamic Asset Allocation">Dynamic Asset Allocation</option>
+                        </select>
+                        <div class="error-feedback" id="error-plan">Please select a strategy</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Message / Investment Horizon</label>
+                        <textarea id="form-message" rows="3" placeholder="Tell us about your investment capital or goals..."></textarea>
+                    </div>
+                    
+                    <!-- COMPLIANCE CHECKBOX -->
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="form-consent-disclaimer" required>
+                        <label for="form-consent-disclaimer">
+                            I understand that investments in securities markets are subject to market risks. I have read the <a href="#sebi-disclaimer-modal" id="form-read-disclaimer-link">Disclaimer Popup</a> and confirm that I wish to receive communication from Fort Capital regarding portfolio advisory services. *
+                        </label>
+                    </div>
+                    <div class="error-feedback checkbox-error" id="error-consent">You must accept the risk disclaimer to submit</div>
+
+                    <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                        <span>Submit Enquiry</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER WITH MANDATORY REGULATORY DECLARATIONS -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="footer-logo-icon">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        <span>Fort Capital</span>
+                    </div>
+                    <p class="brand-bio">
+                        Providing research-backed model portfolios and investment advisory. Committed to client transparency and complete compliance with industry standards.
+                    </p>
+                    <button class="btn btn-xs btn-outline btn-inline" id="open-disclaimer-footer-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14" style="margin-right: 5px;">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="12" y1="16" x2="12" y2="12"/>
+                            <line x1="12" y1="8" x2="12.01" y2="8"/>
+                        </svg>
+                        Show SEBI Disclaimer Popup
+                    </button>
+                </div>
+                <div class="footer-links-col">
+                    <h5>Quick Navigation</h5>
+                    <ul>
+                        <li><a href="#about">Research Methodology</a></li>
+                        <li><a href="#services">Advisory Portfolios</a></li>
+                        <li><a href="#performance">Historical Performance</a></li>
+                        <li><a href="#risk-profiler">Risk Profiler Tool</a></li>
+                        <li><a href="#compliance">Regulatory Details</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h5>Legal & Disclaimers</h5>
+                    <ul>
+                        <li><a href="#" onclick="alert('This website is a mock presentation for advisory demonstration purposes.'); return false;">Terms of Use</a></li>
+                        <li><a href="#" onclick="alert('Privacy Policy: All information collected in the Risk Profiler is encrypted and never sold.'); return false;">Privacy Policy</a></li>
+                        <li><a href="#" onclick="alert('Refund Policy: No refunds are permitted once advisory agreement execution is finalized.'); return false;">Refund Policy</a></li>
+                        <li><a href="#compliance">Escalation Desk</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <!-- STANDARD DISCLAIMER BLOCK -->
+            <div class="legal-compliance-block">
+                <p><strong>Disclaimer:</strong> Investment in securities market are subject to market risks. Read all the related documents carefully before investing. Registration granted by regulatory bodies, membership of BASL and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors.</p>
+                <p>Fort Capital Investment Advisory is a proprietary investment advisory concern. Logo and brand name represent proprietary branding and are trademarked. Historical model portfolio returns posted on this website are for educational reference and analytical representation only. Fort Capital makes no representation, warranty or guarantee as to the accuracy, completeness or reliability of the information. Support contact email: <a href="mailto:support@fortcapitalinvestmentadvisory.org">support@fortcapitalinvestmentadvisory.org</a>.</p>
+                
+                <p class="copyright-text">
+                    &copy; 2026 Fort Capital Investment Advisory. All rights reserved. Built with premium compliance standards.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- TOAST NOTIFICATION CONTAINER -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- MAIN APP SCRIPT -->
+    <script src="app.js"></script>
+</body>
+</html>
